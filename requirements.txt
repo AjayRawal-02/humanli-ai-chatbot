@@ -1,0 +1,12 @@
+streamlit
+requests
+beautifulsoup4
+langchain
+langchain-community
+langchain-openai
+chromadb
+sentence-transformers
+python-dotenv
+tiktoken
+#  and an openai api key to paste it in my openai pi key in .streamlit/secrets.toml file cause my free ubscription has ended
+# git not allow you to upload api key you make folder and file as i describe and paste your api key
